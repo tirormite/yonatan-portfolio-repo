@@ -197,7 +197,7 @@ body{overflow-x:clip}main{position:relative;z-index:1}
 <main id="main">
 <section id="home">
  <div class="slides" aria-hidden="true">
-  <img src="images/hospital/02.jpg" alt="" class="on" fetchpriority="high"><img src="images/stadium/01.jpg" alt="" loading="lazy"><img src="images/mixed-use-g6/02.jpg" alt="" loading="lazy"><img src="images/housing-design-jimma/01.jpg" alt="" loading="lazy"><img src="images/apartments/01.jpg" alt="" loading="lazy">
+  <img src="images/hospital/02.jpg" alt="" class="on" fetchpriority="high"><img src="images/stadium/01.jpg" alt="" loading="lazy"><img src="images/mixed-use-g6/02.jpg" alt="" loading="lazy"><img src="images/housing-design-jimma/01.jpg" alt="" loading="lazy"><img src="images/masho-furniture-interior/01.jpg" alt="" loading="lazy">
  </div>
  <svg class="blueprint" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g><path pathLength="1" d="M60 640H1140"/><path pathLength="1" d="M780 640V230H1010V640"/><path pathLength="1" d="M780 330H1010M780 430H1010M780 530H1010M895 230V640"/><path pathLength="1" d="M730 230V640M720 230h20M720 640h20"/><path pathLength="1" d="M120 640A210 210 0 0 1 540 640"/><path pathLength="1" d="M330 430V640M120 640L330 430L540 640"/></g></svg>
  <div class="wrap hero-in">
@@ -231,21 +231,7 @@ body{overflow-x:clip}main{position:relative;z-index:1}
   <h3>Education</h3>
   <div class="edu"><b>Jimma University</b><span>B.Sc. in Architecture</span><span>CGPA 3.31 / 4.00</span></div>
   <h3>Experience</h3>
-  <div class="job">
-  <b>Bluelight Consultancy</b>
-  <span>3D Rendering &amp; Working Drawings</span>
-  <span>July 2016 E.C. – September 2019 E.C.</span>
-  <span>Designed mixed-use buildings and interiors, produced 3D renderings and working drawings.</span>
-  <span>Supervisor: Engineer Sintayehu Melese · +251 91 303 2311</span>
-  </div>
- 
-  <div class="job">
-  <b>Masho Furniture &amp; Interior</b>
-  <span>3D Rendering &amp; Working Drawings</span>
-  <span>September 2019 E.C. – Present</span>
-  <span>Designed Residential buildings and interiors, produced 3D renderings and working drawings.</span>
-  <span>Supervisor: Architect Tinsae Admasu · +251 97 968 7247</span>
-  </div>
+  <div class="job"><b>Bluelight Consultancy</b><span>3D Rendering &amp; Working Drawings</span><span>July 1, 2016 E.C – Present</span><span>Designed mixed-use buildings and interiors, produced 3D renderings and working drawings.</span><span>Supervisor: Engineer Sintayehu Melese · +251 91 303 2311</span></div>
   <h3>Software skills</h3>
   <div class="bars rv" id="bars"></div>
   <h3>What I do</h3>
@@ -296,10 +282,8 @@ const PROJECTS=[
  {id:'mixed-use-g4',t:'Mixed-Use, G+4',type:'exterior',d:'A sophisticated G+4 mixed-use development with a refined architectural profile, seamlessly integrating retail, residential, and corporate spaces.',y:'2026',l:'Halaba Kulito',a:'245 m²',img:R('mixed-use-g4',3)},
  {id:'housing-design-jimma',t:'Housing Design Jimma',type:'exterior',d:'A residential neighborhood design with apartment blocks, row houses and villas, a kindergarten, sports courts, a church and a landscaped street network.',y:'2025',l:'Mentina Kebele',img:R('housing-design-jimma',18)},
  {id:'guest-house',t:'Guest House',type:'interior',d:'A modern guest house interior featuring a warm, neutral palette, clean lines, and an inviting layout optimized for comfortable guest accommodation.',y:'2023',l:'Jimma City',a:'52 m²',img:R('guest-house',3),video:'video/guest-house.mp4',poster:'video/guest-house.jpg'},
- {id:'open-plan-apartment',t:'Open-Plan Apartment',type:'interior',d:'A light apartment interior with connected living, dining and kitchen areas, a calm grey and white palette, and a restful bedroom and bathroom.',img:R('apartments',11)},
  {id:'residence',t:'Residential Apartment',type:'interior',d:'A residential apartment interior with a soft neutral palette, marble accents, and a layout planned for comfortable everyday living.',img:R('residence',6)},
- {id:'office',t:'Executive Office',type:'interior',d:'An executive office interior with built-in timber shelving, a meeting table and a lounge corner, finished in warm taupe and brown tones.',img:R('office',5)},
- {id:'masho-furniture-interior',t:'Masho furniture & interior',type:'interior',d:'A residential interior with a living room, a feature TV wall, an open kitchen with an island and built-in furniture, in white and warm timber finishes.',img:R('masho-furniture-interior',8)}
+ {id:'masho-furniture-interior',t:'Masho furniture & interior',type:'interior',d:'A residential interior with a living room, a feature TV wall, an open kitchen with an island and built-in furniture, in white and warm timber finishes.',img:R('masho-furniture-interior',27)}
 ];
 const SOFT=[['AutoCAD',90],['ArchiCAD',85],['Revit',95],['Lumion',95],['D5 Render',95],['SketchUp',88],['Enscape',80],['Adobe Illustrator',90],['Adobe Photoshop',75]];
 const $=s=>document.querySelector(s),th=i=>i+'-t.jpg',fu=i=>i+'.jpg';
@@ -347,7 +331,7 @@ $('#stats').innerHTML=[[PROJECTS.length,'Projects'],[photos,'Photos and drawings
 setTimeout(()=>document.querySelectorAll('#stats b').forEach(count),RM?0:1900);
 const names=PROJECTS.map(p=>`<span>${p.t}</span>`).join('');$('#mq').innerHTML=names+names;
 // hero slideshow
-const imgs=[...document.querySelectorAll('.slides img')],feat=['hospital','stadium','mixed-use-g6','housing-design-jimma','open-plan-apartment'];let si=0;
+const imgs=[...document.querySelectorAll('.slides img')],feat=['hospital','stadium','mixed-use-g6','housing-design-jimma','masho-furniture-interior'];let si=0;
 const cap=$('#cap');const setCap=()=>{const p=PROJECTS.find(x=>x.id==feat[si]);cap.textContent='Featured: '+p.t;cap.dataset.id=p.id};setCap();
 cap.onclick=()=>open(cap.dataset.id);
 setInterval(()=>{if(document.hidden)return;const o=imgs[si];o.classList.remove('on');o.classList.add('out');setTimeout(()=>o.classList.remove('out'),1800);si=(si+1)%imgs.length;imgs[si].classList.add('on');setCap()},7000);
